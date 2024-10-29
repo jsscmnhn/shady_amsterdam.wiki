@@ -1,8 +1,8 @@
-# 1.  Ovell Explanation
+# Ovell Explanation
 ## xxx
 ### xxxx
 aaaaaaaaaaaaa
 
-# 2.  Identification
+# Identification
 
-# 3.  Evaluation
+# Evaluation
