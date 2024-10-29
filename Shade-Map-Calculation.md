@@ -1,0 +1,1 @@
+This page will explain all code of the shade map calculation
